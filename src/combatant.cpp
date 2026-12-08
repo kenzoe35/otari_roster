@@ -15,10 +15,16 @@ Combatant::Combatant(const std::string& name, bool side, int max_hp, int armor_c
       initiative_(0) {}
 
 bool Combatant::is_alive() const {
-    return false;
+    return current_hp_ > 0;
 }
 
 void Combatant::take_damage(int amount) {
+    if (amount > 0) {
+        current_hp_ -= amount;
+        if (current_hp_ < 0) {
+            current_hp_ = 0;
+        }
+    }
 }
 
 void Combatant::roll_initiative() {
