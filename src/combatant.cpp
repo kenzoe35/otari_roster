@@ -34,21 +34,21 @@ void Combatant::attack(Combatant& target) {
 }
 
 std::string Combatant::get_name() const {
-    return "";
+    return name_;
 }
 
 bool Combatant::get_side() const {
-    return false;
+    return side_;
 }
 
 int Combatant::get_initiative() const {
-    return 0;
+    return initiative_;
 }
 
 int Combatant::get_current_hp() const {
-    return 0;
+    return current_hp_;
 }
 
 int Combatant::get_armor_class() const {
-    return 0;
+    return armor_class_;
 }
