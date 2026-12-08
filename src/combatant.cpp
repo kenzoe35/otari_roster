@@ -33,6 +33,20 @@ void Combatant::roll_initiative() {
 }
 
 void Combatant::attack(Combatant& target) {
+    int d20 = (std::rand() % 20) + 1;
+    int total = d20 + attack_bonus_;
+
+    std::cout << name_ << " attacks " << target.get_name()
+              << " (roll " << d20 << " + " << attack_bonus_ << " = " << total
+              << " vs AC " << target.get_armor_class() << "): ";
+
+    if (total >= target.get_armor_class()) {
+        std::cout << "HIT for " << damage_ << " damage! \n";
+        target.take_damage(damage_);
+    }
+    else {
+        std::cout << "MISS!\n";
+    }
 }
 
 std::string Combatant::get_name() const {
