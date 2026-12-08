@@ -1,0 +1,48 @@
+#include "Combatant.h"
+#include <cstdlib>
+#include <iostream>
+
+Combatant::Combatant(const std::string& name, bool side, int max_hp, int armor_class,
+                     int attack_bonus, int damage, int initiative_modifier)
+    : name_(name),
+      side_(side),
+      max_hp_(max_hp),
+      current_hp_(max_hp),
+      armor_class_(armor_class),
+      attack_bonus_(attack_bonus),
+      damage_(damage),
+      initiative_modifier_(initiative_modifier),
+      initiative_(0) {}
+
+bool Combatant::is_alive() const {
+    return false;
+}
+
+void Combatant::take_damage(int amount) {
+}
+
+void Combatant::roll_initiative() {
+}
+
+void Combatant::attack(Combatant& target) {
+}
+
+std::string Combatant::get_name() const {
+    return "";
+}
+
+bool Combatant::get_side() const {
+    return false;
+}
+
+int Combatant::get_initiative() const {
+    return 0;
+}
+
+int Combatant::get_current_hp() const {
+    return 0;
+}
+
+int Combatant::get_armor_class() const {
+    return 0;
+}
