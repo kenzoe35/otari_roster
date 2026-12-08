@@ -28,6 +28,8 @@ void Combatant::take_damage(int amount) {
 }
 
 void Combatant::roll_initiative() {
+    int d20 = (std::rand() % 20) + 1;
+    initiative_ = d20 + initiative_modifier_;
 }
 
 void Combatant::attack(Combatant& target) {
