@@ -28,10 +28,10 @@ if(ENABLE_ASAN)
 endif()
 
 add_library(otari_lib STATIC
-    src/Combatant.cpp
-    src/Hero.cpp
-    src/Monster.cpp
-    src/CombatUtils.cpp
+    src/combatant.cpp
+    src/hero.cpp
+    src/monster.cpp
+    src/combatutils.cpp
 )
 target_include_directories(otari_lib PUBLIC include)
 
