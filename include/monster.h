@@ -1,7 +1,7 @@
 #ifndef MONSTER_H
 #define MONSTER_H
 
-#include "Combatant.h"
+#include "combatant.h"
 #include <string>
 
 class Monster : public Combatant {

@@ -1,7 +1,7 @@
 #ifndef HERO_H
 #define HERO_H
 
-#include "Combatant.h"
+#include "combatant.h"
 #include <string>
 
 class Hero : public Combatant {
