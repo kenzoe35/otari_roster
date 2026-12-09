@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `main' implemented with all required parts and choices
 
 ### Changed
-- N/A
+- updated cmakelists
 
 ### Fixed
 - N/A
