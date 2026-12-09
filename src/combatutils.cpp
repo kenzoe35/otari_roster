@@ -40,8 +40,8 @@ void sort_by_initiative(Combatant* roster[], int count) {
 }
 
 int find_by_name(Combatant* roster[], int count, const std::string& target_name) {
-    for (int = 0; if < count; ++i) {
-        if (roster[i] != nullptr && roster[i] - .get_name() == target_name) {
+    for (int i = 0; i < count; ++i) {
+        if (roster[i] != nullptr && roster[i] ->get_name() == target_name) {
             return i;
         }
     }

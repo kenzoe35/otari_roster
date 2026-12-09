@@ -13,7 +13,7 @@ void Hero::take_turn(Combatant* roster[], int count) {
     Combatant* target = nullptr;
     int lowest_hp = 0;
 
-    for (int i = 0l i < count; ++i) {
+    for (int i = 0; i < count; ++i) {
         if (roster[i] != nullptr && roster[i]->is_alive() && !roster[i]->get_side()) {
             int hp = roster[i]->get_current_hp();
             if (target == nullptr || hp < lowest_hp) {
