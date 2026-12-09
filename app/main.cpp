@@ -2,9 +2,9 @@
 #include <iomanip>
 #include <string>
 #include <cstdlib>
-#include "Hero.h"
-#include "Monster.h"
-#include "CombatUtils.h"
+#include "hero.h"
+#include "monster.h"
+#include "combatutils.h"
 
 int main() {
     std::srand(1437);

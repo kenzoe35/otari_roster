@@ -1,4 +1,4 @@
-#include "Hero.h"
+#include "hero.h"
 #include <iostream>
 
 Hero::Hero(const std::string& name, int max_hp, int armor_class,

@@ -1,4 +1,4 @@
-#include "Monster.h"
+#include "monster.h"
 #include <iostream>
 
 Monster::Monster(const std::string& name, int max_hp, int armor_class,

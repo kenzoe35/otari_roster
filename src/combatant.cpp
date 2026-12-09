@@ -1,4 +1,4 @@
-#include "Combatant.h"
+#include "combatant.h"
 #include <cstdlib>
 #include <iostream>
 

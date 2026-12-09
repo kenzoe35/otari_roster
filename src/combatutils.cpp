@@ -1,5 +1,5 @@
-#include "CombatUtils.h"
-#include "Combatant.h"
+#include "combatutils.h"
+#include "combatant.h"
 #include <iostream>
 
 void run_round(Combatant* roster[], int count) {
