@@ -10,7 +10,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Planned or in-progress features not yet in a tagged release.
 
-## [0.1.0] - 2026-12-07 Example
+## [0.0.1] - 2026-12-08
+
+### Added
+- `is_alive', 'take_damage', 'roll_initiative', 'attack', and getters for Combatant Class
+- 'take_turn' override for Hero
+
+### Changed
+- Updated 'take_turn' flowchart to match current code
+
+### Fixed
+- N/A
+
+## Example Format [Unreleased]
+
+### Added
+- Planned or in-progress features not yet in a tagged release.
+
+## [0.0.1] - 2026-12-07 Example
 
 ### Added
 - `combat_over`, `sort_by_initiative` (descending insertion sort), and `find_by_name` functions.
