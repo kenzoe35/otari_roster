@@ -9,4 +9,5 @@ void Monster::take_turn(Combatant* roster[], int count) {
 }
 
 void Monster::describe() const {
+    std::cout << name_ << " | Monster | HP: " << current_hp_ << " | AC: " << armor_class_ << "\n";
 }
